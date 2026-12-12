@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Варианты дизайна · Demo-first · Б2Б-код</title>
+    <meta
+      name="description"
+      content="Три конкурирующих скина продающей страницы B2B-System: Trust Calm, Refined Glass, Daylight Navy. Demo primary."
+    />
+    <link rel="icon" type="image/svg+xml" href="/b2b-kod-site/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&family=Manrope:wght@500;600;700;800&family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>:root{--page-bg:#10141a;--page-ink:#eef1f4;--page-mute:#9aa3ad;--page-line:#ffffff1f;--page-card:#171c24}*{box-sizing:border-box}body{background:var(--page-bg);color:var(--page-ink);margin:0;font-family:"Source Sans 3",Segoe UI,sans-serif;line-height:1.5}a{color:inherit}.shell{width:min(100% - 2rem,1200px);margin:0 auto}header.top{border-bottom:1px solid var(--page-line);z-index:30;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);background:#10141aeb;padding:1rem 0;position:sticky;top:0}header.top .shell{flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;display:flex}.brand{letter-spacing:-.03em;font-family:Manrope,sans-serif;font-weight:700;text-decoration:none}.brand span{color:#3db8a8}nav.top-nav{flex-wrap:wrap;gap:.85rem;font-size:.9rem;display:flex}nav.top-nav a{color:var(--page-mute);text-decoration:none}nav.top-nav a:hover{color:var(--page-ink)}.intro{padding:2.25rem 0 1.5rem}.intro h1{letter-spacing:-.04em;margin:0 0 .65rem;font-family:Manrope,sans-serif;font-size:clamp(1.7rem,3.4vw,2.45rem)}.intro p{max-width:48rem;color:var(--page-mute);margin:0}.intro .rule{color:#c5ccd4;margin-top:.85rem;font-size:.92rem}.picks{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding-bottom:2rem;display:grid}.pick{border:1px solid var(--page-line);background:var(--page-card);border-radius:16px;flex-direction:column;text-decoration:none;transition:transform .25s,border-color .25s;display:flex;overflow:hidden}.pick:hover{border-color:#ffffff47;transform:translateY(-3px)}.pick__preview{height:168px;position:relative;overflow:hidden}.pick__meta{gap:.3rem;padding:1rem 1.05rem 1.15rem;display:grid}.pick__meta .tag{letter-spacing:.12em;text-transform:uppercase;color:var(--page-mute);font-size:.7rem}.pick__meta strong{letter-spacing:-.02em;font-family:Manrope,sans-serif;font-size:1.08rem}.pick__meta span{color:var(--page-mute);font-size:.9rem}.swatches{gap:.35rem;margin-top:.35rem;display:flex}.swatches i{border:1px solid #fff3;border-radius:999px;width:.95rem;height:.95rem;display:block}.mini{align-content:end;gap:.35rem;height:100%;padding:1rem;display:grid}.mini h3{letter-spacing:-.035em;margin:0;font-size:1.35rem;line-height:1.05}.mini h3 em{color:var(--a);font-style:normal}.mini p{opacity:.85;max-width:16rem;margin:0;font-size:.78rem}.mini .cta{background:var(--a);color:#fff;border-radius:999px;align-items:center;width:fit-content;min-height:1.85rem;margin-top:.2rem;padding:0 .8rem;font-size:.75rem;font-weight:650;display:inline-flex}.section-label{letter-spacing:.14em;text-transform:uppercase;color:var(--page-mute);margin:0 0 .75rem;font-size:.78rem}.frames{gap:2rem;padding-bottom:3.5rem;display:grid}.frame{border:1px solid var(--page-line);background:#0a0d11;border-radius:18px;overflow:hidden}.frame__bar{border-bottom:1px solid var(--page-line);background:#12171e;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding:.85rem 1.1rem;display:flex}.frame__bar strong{letter-spacing:-.02em;font-family:Manrope,sans-serif}.frame__bar span{color:var(--page-mute);font-size:.88rem}.frame__stage{max-height:none}.mock{--ink:#1c2b36;--mute:#1c2b369e;--soft:#1c2b36c7;--line:#1c2b361f;--panel:#fff;--a:#2f6f7e;--bg:#eef2f5;color:var(--ink);background:var(--bg);padding:1rem 1rem 1.35rem;font-family:Figtree,sans-serif}.mock *{box-sizing:border-box}.m-nav{border:1px solid var(--line);background:var(--panel);border-radius:999px;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.1rem;padding:.65rem 1rem;display:flex}.m-nav b{font-family:var(--display,inherit);letter-spacing:-.03em;font-size:1.02rem}.m-nav b em{color:var(--a);font-style:normal}.m-nav .links{color:var(--mute);flex-wrap:wrap;gap:.85rem;font-size:.82rem;display:flex}.m-hero{border:1px solid var(--line);background:var(--panel);box-shadow:var(--shadow,0 10px 28px #1c2b360f);border-radius:18px;max-width:42rem;padding:1.35rem 1.4rem 1.5rem}.m-eyebrow{letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 .55rem;font-size:.72rem;font-weight:600}.m-brand{font-family:var(--display,inherit);letter-spacing:-.045em;margin:0 0 .7rem;font-size:clamp(2rem,4vw,2.7rem);font-weight:700;line-height:1}.m-brand em{color:var(--a);font-style:normal}.m-lead{letter-spacing:-.02em;max-width:34rem;margin:0 0 .65rem;font-size:clamp(1.05rem,2vw,1.28rem);font-weight:600;line-height:1.35}.m-sub{color:var(--soft);max-width:34rem;margin:0 0 1.1rem;font-size:.98rem;line-height:1.55}.m-actions{flex-wrap:wrap;gap:.55rem;display:flex}.btn-p,.btn-g{border-radius:999px;justify-content:center;align-items:center;min-height:2.55rem;padding:0 1.15rem;font-size:.92rem;font-weight:650;text-decoration:none;transition:transform .2s,box-shadow .2s;display:inline-flex}.btn-p{background:var(--a);color:#fff;box-shadow:0 8px 20px color-mix(in srgb, var(--a) 28%, transparent)}.btn-p:hover{transform:translateY(-2px)}.btn-g{border:1px solid var(--line);color:var(--ink);background:0 0}.m-micro{color:var(--mute);margin:.85rem 0 0;font-size:.84rem}.m-block{margin-top:1.15rem}.m-label{letter-spacing:.12em;text-transform:uppercase;color:var(--a);margin:0 0 .35rem;font-size:.72rem;font-weight:650}.m-h2{font-family:var(--display,inherit);letter-spacing:-.03em;margin:0 0 .45rem;font-size:1.25rem;line-height:1.2}.m-text{color:var(--soft);max-width:40rem;margin:0 0 .85rem;font-size:.92rem}.not-us{grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;display:grid}.not-us article{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:.9rem 1rem}.not-us strong{letter-spacing:-.02em;margin-bottom:.25rem;font-size:.95rem;display:block}.not-us p{color:var(--soft);margin:0;font-size:.86rem}.metrics{grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;display:grid}.metrics article{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:.85rem .95rem}.metrics strong{font-family:var(--display,inherit);letter-spacing:-.03em;margin-bottom:.2rem;font-size:1.05rem;display:block}.metrics span{color:var(--soft);font-size:.82rem}.stage{border:1px solid var(--line);background:#0b1016;border-radius:16px;margin-top:.85rem;overflow:hidden}.stage__chrome{background:#ffffff0a;border-bottom:1px solid #ffffff14;align-items:center;gap:.4rem;padding:.55rem .8rem;display:flex}.stage__dot{background:#ffffff47;border-radius:50%;width:.45rem;height:.45rem}.stage__url{color:#ffffff80;margin-left:.45rem;font-size:.72rem}.stage img{aspect-ratio:16/8.2;object-fit:cover;object-position:top center;width:100%;height:auto;display:block}.stage__cap{color:#ffffff9e;background:#0b1016;margin:0;padding:.55rem .85rem .7rem;font-size:.8rem}.m-sticky{border:1px solid var(--line);background:var(--panel);box-shadow:var(--shadow,0 10px 28px #1c2b3614);border-radius:999px;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem;margin-top:1rem;padding:.7rem .85rem .7rem 1.05rem;display:flex}.m-sticky p{color:var(--soft);margin:0;font-size:.88rem}.m-sticky p b{color:var(--ink)}.m-sticky .m-actions{gap:.45rem}.m-sticky .btn-p,.m-sticky .btn-g{min-height:2.25rem;padding:0 .95rem;font-size:.85rem}.skin-trust{--display:Literata, Georgia, serif;--ink:#1c2b36;--mute:#1c2b368c;--soft:#1c2b36c7;--line:#1c2b361f;--panel:#ffffffe0;--a:#2f6f7e;--bg:linear-gradient(180deg, #eef2f5 0%, #e4e9ee 100%);--shadow:0 12px 30px #1c2b3612;background:var(--bg);font-family:Figtree,sans-serif}.skin-trust .m-brand,.skin-trust .m-h2,.skin-trust .m-nav b,.skin-trust .metrics strong{font-family:Literata,Georgia,serif;font-weight:600}.skin-trust .btn-p,.skin-trust .btn-g{border-radius:10px}.skin-trust .m-sticky{border-radius:14px}.skin-trust .stage{background:#dfe6eb}.skin-trust .stage__chrome,.skin-trust .stage__cap{color:#1c2b368c;background:#d7dee4;border-color:#1c2b3614}.skin-trust .stage__url{color:#1c2b3673}.skin-trust .stage__dot{background:#1c2b3640}.skin-glass{--display:Manrope, sans-serif;--ink:#f2f5f8;--mute:#f2f5f885;--soft:#f2f5f8c7;--line:#ffffff24;--panel:#ffffff12;--a:#3db8a8;--shadow:0 8px 32px #00000047, inset 0 1px 0 #ffffff59;color:var(--ink);background:radial-gradient(55% 40% at 12% 10%,#3db8a81f,#0000 60%),radial-gradient(45% 35% at 90% 0,#d4a57414,#0000 55%),linear-gradient(165deg,#0a1016 0%,#121a24 50%,#0e1620 100%);font-family:"Source Sans 3",sans-serif}.skin-glass .m-nav,.skin-glass .m-hero,.skin-glass .not-us article,.skin-glass .metrics article,.skin-glass .m-sticky{-webkit-backdrop-filter:blur(16px);box-shadow:var(--shadow);background:#ffffff0f}.skin-glass .m-brand,.skin-glass .m-nav b,.skin-glass .m-h2,.skin-glass .metrics strong{font-family:Manrope,sans-serif}.skin-glass .btn-p{color:#041014;background:linear-gradient(135deg,#3db8a8,#2a9a8c)}.skin-glass .btn-g{color:var(--ink);border-color:#ffffff38}.skin-day{--display:Outfit, sans-serif;--ink:#0b1f3a;--mute:#0b1f3a85;--soft:#0b1f3ac7;--line:#0b1f3a1a;--panel:#fff;--a:#1e4b8c;--shadow:0 8px 24px #0b1f3a12;background:linear-gradient(#f5f7fa 0%,#eef1f6 100%);font-family:Outfit,sans-serif}.skin-day .m-nav{border-radius:12px}.skin-day .m-hero,.skin-day .not-us article,.skin-day .metrics article{box-shadow:var(--shadow);border-radius:12px}.skin-day .btn-p,.skin-day .btn-g,.skin-day .m-sticky{border-radius:10px}.skin-day .stage{background:#e8edf3}.skin-day .stage__chrome,.skin-day .stage__cap{color:#0b1f3a8c;background:#dde4ee;border-color:#0b1f3a14}.skin-day .stage__url{color:#0b1f3a73}.skin-day .stage__dot{background:#0b1f3a40}.t-trust{--a:#2f6f7e;color:#1c2b36;background:linear-gradient(#eef2f5,#e4e9ee);font-family:Figtree,sans-serif}.t-trust h3{font-family:Literata,Georgia,serif;font-weight:600}.t-trust .cta{color:#f4fafb;border-radius:8px}.t-glass{--a:#3db8a8;color:#f2f5f8;background:radial-gradient(60% 50% at 15% 20%,#3db8a838,#0000 60%),linear-gradient(165deg,#0a1016,#121a24 50%,#0e1620);font-family:Manrope,sans-serif}.t-glass .cta{color:#041014}.t-day{--a:#1e4b8c;color:#0b1f3a;background:linear-gradient(#f5f7fa,#e8edf3);font-family:Outfit,sans-serif}.t-day .cta{color:#f5f8fc}footer.page-foot{border-top:1px solid var(--page-line);color:var(--page-mute);padding:1.4rem 0 2rem;font-size:.92rem}footer.page-foot .actions{flex-wrap:wrap;gap:.5rem;margin-top:.75rem;display:flex}footer.page-foot button{appearance:none;border:1px solid var(--page-line);background:var(--page-card);color:var(--page-ink);font:inherit;cursor:pointer;border-radius:999px;padding:.55rem .95rem}footer.page-foot button:hover{border-color:#ffffff4d}@media (width<=960px){.picks,.not-us,.metrics,.picks{grid-template-columns:1fr}}@media (width<=720px){.m-nav .links{display:none}}</style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="shell">
+        <a class="brand" href="../">Б2Б-<span>код</span></a>
+        <nav class="top-nav">
+          <a href="../">Сайт</a>
+          <a href="../system/">/system/</a>
+          <a href="#a-trust">A Trust</a>
+          <a href="#b-glass">B Glass</a>
+          <a href="#c-day">C Day</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="intro">
+        <h1>Три продающих дизайна · Demo-first</h1>
+        <p>
+          По спецификации редизайна v1 и скилу психолога доверия. Один смысл и один
+          путь: боль → честные границы → <strong>Открыть Demo</strong> → счёт.
+          Без фейковых KPI, без «купить» выше Demo, без purple/cream-клише.
+        </p>
+        <p class="rule">
+          Критерий выбора: какой скин чаще приводит к клику «Открыть Demo» за 10 секунд.
+        </p>
+      </section>
+
+      <section class="picks" aria-label="Выбор скина">
+        <a class="pick" href="#a-trust">
+          <div class="pick__preview t-trust">
+            <div class="mini">
+              <h3>B2B-<em>System</em></h3>
+              <p>Спокойствие и контроль для ЛПР</p>
+              <span class="cta">Открыть Demo</span>
+            </div>
+          </div>
+          <div class="pick__meta">
+            <div class="tag">A · Trust Calm</div>
+            <strong>Literata + Figtree</strong>
+            <span>Светлый slate-teal. Снижает тревогу «ещё одна система».</span>
+            <div class="swatches">
+              <i style="background: #eef2f5"></i>
+              <i style="background: #1c2b36"></i>
+              <i style="background: #2f6f7e"></i>
+              <i style="background: #ffffff"></i>
+            </div>
+          </div>
+        </a>
+
+        <a class="pick" href="#b-glass">
+          <div class="pick__preview t-glass">
+            <div class="mini">
+              <h3>B2B-<em>System</em></h3>
+              <p>Узнаваемый тёмный glass, чище иерархия</p>
+              <span class="cta">Открыть Demo</span>
+            </div>
+          </div>
+          <div class="pick__meta">
+            <div class="tag">B · Refined Glass</div>
+            <strong>Manrope + Source Sans 3</strong>
+            <span>Текущая витрина, orbs ослаблены, glass только в панелях.</span>
+            <div class="swatches">
+              <i style="background: #0c1218"></i>
+              <i style="background: #3db8a8"></i>
+              <i style="background: #d4a574"></i>
+              <i style="background: #f2f5f8"></i>
+            </div>
+          </div>
+        </a>
+
+        <a class="pick" href="#c-day">
+          <div class="pick__preview t-day">
+            <div class="mini">
+              <h3>B2B-<em>System</em></h3>
+              <p>Дневной navy — «можно показать совету»</p>
+              <span class="cta">Открыть Demo</span>
+            </div>
+          </div>
+          <div class="pick__meta">
+            <div class="tag">C · Daylight Navy</div>
+            <strong>Outfit</strong>
+            <span>Белые панели, без glass. Demo как безопасный шаг.</span>
+            <div class="swatches">
+              <i style="background: #f5f7fa"></i>
+              <i style="background: #0b1f3a"></i>
+              <i style="background: #1e4b8c"></i>
+              <i style="background: #ffffff"></i>
+            </div>
+          </div>
+        </a>
+      </section>
+
+      <p class="section-label">Полные макеты продающей страницы</p>
+
+      <div class="frames">
+        <!-- A -->
+        <article class="frame" id="a-trust">
+          <div class="frame__bar">
+            <strong>A · Trust Calm</strong>
+            <span>психолог доверия · Literata + Figtree · data-theme="trust"</span>
+          </div>
+          <div class="frame__stage">
+            <div class="mock skin-trust">
+              <div class="m-nav">
+                <b>Б2Б-<em>код</em></b>
+                <div class="links">
+                  <span>Компания</span><span>B2B-System</span><span>Тарифы</span><span>Демо</span
+                  ><span>Счёт</span>
+                </div>
+              </div>
+
+              <div class="m-hero">
+                <p class="m-eyebrow">Продукт Б2Б-код · Demo first</p>
+                <h2 class="m-brand">B2B-<em>System</em></h2>
+                <p class="m-lead">
+                  После «сделка выиграна» вы теряете картину. Demo показывает контур
+                  до денег.
+                </p>
+                <p class="m-sub">
+                  Объект, задачи, документы и чтение 1С в одном маршруте. Не замена
+                  CRM и не бухгалтерия — операционная оболочка поверх того, что уже
+                  есть.
+                </p>
+                <div class="m-actions">
+                  <a
+                    class="btn-p"
+                    href="https://system.b2bcode.ru"
+                    target="_blank"
+                    rel="noopener"
+                    >Открыть Demo</a
+                  >
+                  <a class="btn-g" href="../system/#connect">Получить счёт</a>
+                  <a class="btn-g" href="../system/#workspace">Как выглядит внутри</a>
+                </div>
+                <p class="m-micro">1С не переписываем · можно сначала посмотреть Demo</p>
+              </div>
+
+              <div class="m-block">
+                <p class="m-label">Чем не являемся</p>
+                <h3 class="m-h2">Снимаем страх «ещё одной системы вместо всего»</h3>
+                <p class="m-text">
+                  Если нужна только воронка — лучше amoCRM. 1С не заменяем: деньги
+                  читаем. Торговый склад не делаем.
+                </p>
+                <div class="not-us">
+                  <article>
+                    <strong>Не amoCRM / не воронка</strong>
+                    <p>Воронку не подменяем. Связываем продажу с запуском проекта.</p>
+                  </article>
+                  <article>
+                    <strong>Не 1С и не бухгалтерия</strong>
+                    <p>1С остаётся master денег. Бухгалтерию не ломаем.</p>
+                  </article>
+                  <article>
+                    <strong>Не торговый склад</strong>
+                    <p>Нет заказов «как в МойСклад». Есть объекты и активы.</p>
+                  </article>
+                </div>
+              </div>
+
+              <div class="m-block">
+                <p class="m-label">Честная рамка</p>
+                <h3 class="m-h2">Что уже есть — без выдуманных KPI</h3>
+                <div class="metrics">
+                  <article>
+                    <strong>1 контур</strong>
+                    <span>сделка → проект → документы → деньги</span>
+                  </article>
+                  <article>
+                    <strong>1С = master</strong>
+                    <span>бухгалтерию не ломаем</span>
+                  </article>
+                  <article>
+                    <strong>от 9 900 ₽</strong>
+                    <span>месяц · счёт после Demo</span>
+                  </article>
+                  <article>
+                    <strong>реферал</strong>
+                    <span>месяцы вам и другу после оплаты</span>
+                  </article>
+                </div>
+                <div class="stage" aria-label="Схема UI">
+                  <div class="stage__chrome">
+                    <span class="stage__dot"></span>
+                    <span class="stage__dot"></span>
+                    <span class="stage__dot"></span>
+                    <span class="stage__url">system.b2bcode.ru · схема UI</span>
+                  </div>
+                  <img
+                    src="/b2b-kod-site/product/ui-projects-board.jpg"
+                    alt="Схема экрана проектов B2B-System"
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                  />
+                  <p class="stage__cap">Схема UI · факт интерфейса — в Demo</p>
+                </div>
+              </div>
+
+              <div class="m-sticky">
+                <p><b>Сначала Demo</b> — контур на стенде. Счёт — когда подойдёт.</p>
+                <div class="m-actions">
+                  <a class="btn-g" href="../system/#connect">Получить счёт</a>
+                  <a
+                    class="btn-p"
+                    href="https://system.b2bcode.ru"
+                    target="_blank"
+                    rel="noopener"
+                    >Открыть Demo</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- B -->
+        <article class="frame" id="b-glass">
+          <div class="frame__bar">
+            <strong>B · Refined Glass</strong>
+            <span>текущая витрина · Manrope · data-theme="glass"</span>
+          </div>
+          <div class="frame__stage">
+            <div class="mock skin-glass">
+              <div class="m-nav">
+                <b>Б2Б-<em>код</em></b>
+                <div class="links">
+                  <span>Компания</span><span>B2B-System</span><span>Тарифы</span><span>Демо</span
+                  ><span>Счёт</span>
+                </div>
+              </div>
+
+              <div class="m-hero">
+                <p class="m-eyebrow">Продукт Б2Б-код · Demo first</p>
+                <h2 class="m-brand">B2B-<em>System</em></h2>
+                <p class="m-lead">
+                  После «сделка выиграна» вы теряете картину. Demo показывает контур
+                  до денег.
+                </p>
+                <p class="m-sub">
+                  Объект, задачи, документы и чтение 1С в одном маршруте. Не замена
+                  CRM и не бухгалтерия — операционная оболочка поверх того, что уже
+                  есть.
+                </p>
+                <div class="m-actions">
+                  <a
+                    class="btn-p"
+                    href="https://system.b2bcode.ru"
+                    target="_blank"
+                    rel="noopener"
+                    >Открыть Demo</a
+                  >
+                  <a class="btn-g" href="../system/#connect">Получить счёт</a>
+                  <a class="btn-g" href="../system/#workspace">Как выглядит внутри</a>
+                </div>
+                <p class="m-micro">1С не переписываем · можно сначала посмотреть Demo</p>
+              </div>
+
+              <div class="m-block">
+                <p class="m-label">Чем не являемся</p>
+                <h3 class="m-h2">Снимаем страх «ещё одной системы вместо всего»</h3>
+                <p class="m-text">
+                  Если нужна только воронка — лучше amoCRM. 1С не заменяем: деньги
+                  читаем. Торговый склад не делаем.
+                </p>
+                <div class="not-us">
+                  <article>
+                    <strong>Не amoCRM / не воронка</strong>
+                    <p>Воронку не подменяем. Связываем продажу с запуском проекта.</p>
+                  </article>
+                  <article>
+                    <strong>Не 1С и не бухгалтерия</strong>
+                    <p>1С остаётся master денег. Бухгалтерию не ломаем.</p>
+                  </article>
+                  <article>
+                    <strong>Не торговый склад</strong>
+                    <p>Нет заказов «как в МойСклад». Есть объекты и активы.</p>
+                  </article>
+                </div>
+              </div>
+
+              <div class="m-block">
+                <p class="m-label">Честная рамка</p>
+                <h3 class="m-h2">Что уже есть — без выдуманных KPI</h3>
+                <div class="metrics">
+                  <article>
+                    <strong>1 контур</strong>
+                    <span>сделка → проект → документы → деньги</span>
+                  </article>
+                  <article>
+                    <strong>1С = master</strong>
+                    <span>бухгалтерию не ломаем</span>
+                  </article>
+                  <article>
+                    <strong>от 9 900 ₽</strong>
+                    <span>месяц · счёт после Demo</span>
+                  </article>
+                  <article>
+                    <strong>реферал</strong>
+                    <span>месяцы вам и другу после оплаты</span>
+                  </article>
+                </div>
+                <div class="stage" aria-label="Схема UI">
+                  <div class="stage__chrome">
+                    <span class="stage__dot"></span>
+                    <span class="stage__dot"></span>
+                    <span class="stage__dot"></span>
+                    <span class="stage__url">system.b2bcode.ru · схема UI</span>
+                  </div>
+                  <img
+                    src="/b2b-kod-site/product/ui-owner-dashboard.jpg"
+                    alt="Схема пульта собственника B2B-System"
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                  />
+                  <p class="stage__cap">Схема UI · факт интерфейса — в Demo</p>
+                </div>
+              </div>
+
+              <div class="m-sticky">
+                <p><b>Сначала Demo</b> — контур на стенде. Счёт — когда подойдёт.</p>
+                <div class="m-actions">
+                  <a class="btn-g" href="../system/#connect">Получить счёт</a>
+                  <a
+                    class="btn-p"
+                    href="https://system.b2bcode.ru"
+                    target="_blank"
+                    rel="noopener"
+                    >Открыть Demo</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- C -->
+        <article class="frame" id="c-day">
+          <div class="frame__bar">
+            <strong>C · Daylight Navy</strong>
+            <span>совет директоров · Outfit · data-theme="day"</span>
+          </div>
+          <div class="frame__stage">
+            <div class="mock skin-day">
+              <div class="m-nav">
+                <b>Б2Б-<em>код</em></b>
+                <div class="links">
+                  <span>Компания</span><span>B2B-System</span><span>Тарифы</span><span>Демо</span
+                  ><span>Счёт</span>
+                </div>
+              </div>
+
+              <div class="m-hero">
+                <p class="m-eyebrow">Продукт Б2Б-код · Demo first</p>
+                <h2 class="m-brand">B2B-<em>System</em></h2>
+                <p class="m-lead">
+                  После «сделка выиграна» вы теряете картину. Demo показывает контур
+                  до денег.
+                </p>
+                <p class="m-sub">
+                  Объект, задачи, документы и чтение 1С в одном маршруте. Не замена
+                  CRM и не бухгалтерия — операционная оболочка поверх того, что уже
+                  есть.
+                </p>
+                <div class="m-actions">
+                  <a
+                    class="btn-p"
+                    href="https://system.b2bcode.ru"
+                    target="_blank"
+                    rel="noopener"
+                    >Открыть Demo</a
+                  >
+                  <a class="btn-g" href="../system/#connect">Получить счёт</a>
+                  <a class="btn-g" href="../system/#workspace">Как выглядит внутри</a>
+                </div>
+                <p class="m-micro">1С не переписываем · можно сначала посмотреть Demo</p>
+              </div>
+
+              <div class="m-block">
+                <p class="m-label">Чем не являемся</p>
+                <h3 class="m-h2">Снимаем страх «ещё одной системы вместо всего»</h3>
+                <p class="m-text">
+                  Если нужна только воронка — лучше amoCRM. 1С не заменяем: деньги
+                  читаем. Торговый склад не делаем.
+                </p>
+                <div class="not-us">
+                  <article>
+                    <strong>Не amoCRM / не воронка</strong>
+                    <p>Воронку не подменяем. Связываем продажу с запуском проекта.</p>
+                  </article>
+                  <article>
+                    <strong>Не 1С и не бухгалтерия</strong>
+                    <p>1С остаётся master денег. Бухгалтерию не ломаем.</p>
+                  </article>
+                  <article>
+                    <strong>Не торговый склад</strong>
+                    <p>Нет заказов «как в МойСклад». Есть объекты и активы.</p>
+                  </article>
+                </div>
+              </div>
+
+              <div class="m-block">
+                <p class="m-label">Честная рамка</p>
+                <h3 class="m-h2">Что уже есть — без выдуманных KPI</h3>
+                <div class="metrics">
+                  <article>
+                    <strong>1 контур</strong>
+                    <span>сделка → проект → документы → деньги</span>
+                  </article>
+                  <article>
+                    <strong>1С = master</strong>
+                    <span>бухгалтерию не ломаем</span>
+                  </article>
+                  <article>
+                    <strong>от 9 900 ₽</strong>
+                    <span>месяц · счёт после Demo</span>
+                  </article>
+                  <article>
+                    <strong>реферал</strong>
+                    <span>месяцы вам и другу после оплаты</span>
+                  </article>
+                </div>
+                <div class="stage" aria-label="Схема UI">
+                  <div class="stage__chrome">
+                    <span class="stage__dot"></span>
+                    <span class="stage__dot"></span>
+                    <span class="stage__dot"></span>
+                    <span class="stage__url">system.b2bcode.ru · схема UI</span>
+                  </div>
+                  <img
+                    src="/b2b-kod-site/product/ui-project-card.jpg"
+                    alt="Схема карточки объекта B2B-System"
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                  />
+                  <p class="stage__cap">Схема UI · факт интерфейса — в Demo</p>
+                </div>
+              </div>
+
+              <div class="m-sticky">
+                <p><b>Сначала Demo</b> — контур на стенде. Счёт — когда подойдёт.</p>
+                <div class="m-actions">
+                  <a class="btn-g" href="../system/#connect">Получить счёт</a>
+                  <a
+                    class="btn-p"
+                    href="https://system.b2bcode.ru"
+                    target="_blank"
+                    rel="noopener"
+                    >Открыть Demo</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="page-foot">
+      <div class="shell">
+        <p>
+          Назовите победителя (A / B / C) — применим как default <code>data-theme</code>
+          на / и /system/. Кнопки ниже только для превью темы на живом сайте.
+        </p>
+        <div class="actions">
+          <button type="button" data-set-theme="trust">Применить Trust на сайт</button>
+          <button type="button" data-set-theme="glass">Применить Glass на сайт</button>
+          <button type="button" data-set-theme="day">Применить Day на сайт</button>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelectorAll("[data-set-theme]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const theme = btn.getAttribute("data-set-theme");
+          try {
+            localStorage.setItem("b2b-theme", theme);
+          } catch (e) {}
+          location.href = "../?theme=" + encodeURIComponent(theme);
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,186 @@
+{
+  "count": 30,
+  "concept": "rich-flow",
+  "variants": [
+    {
+      "id": "01-classic-navy",
+      "title": "Классика · navy · двойная волна",
+      "use": "главный знак / сайт",
+      "group": "classic"
+    },
+    {
+      "id": "02-classic-cobalt",
+      "title": "Классика · cobalt · жирная волна",
+      "use": "знак / презентации",
+      "group": "classic"
+    },
+    {
+      "id": "03-classic-teal",
+      "title": "Классика · teal · двойная волна",
+      "use": "знак / бланк",
+      "group": "classic"
+    },
+    {
+      "id": "04-classic-forest",
+      "title": "Классика · forest",
+      "use": "знак / документы",
+      "group": "classic"
+    },
+    {
+      "id": "05-classic-copper",
+      "title": "Классика · медь",
+      "use": "знак / B2B-бланк",
+      "group": "classic"
+    },
+    {
+      "id": "06-classic-burgundy",
+      "title": "Классика · burgundy",
+      "use": "знак / премиум-носители",
+      "group": "classic"
+    },
+    {
+      "id": "07-classic-amber",
+      "title": "Классика · янтарь",
+      "use": "знак / презентации",
+      "group": "classic"
+    },
+    {
+      "id": "08-classic-inkgold",
+      "title": "Классика · ink + gold",
+      "use": "церемониальный / обложка",
+      "group": "classic"
+    },
+    {
+      "id": "09-classic-mono",
+      "title": "Классика · монохром",
+      "use": "печать / факс / ЧБ",
+      "group": "classic"
+    },
+    {
+      "id": "10-classic-invert",
+      "title": "Классика · тёмный фон",
+      "use": "сайт / соцсети / слайды",
+      "group": "classic"
+    },
+    {
+      "id": "11-form-rounded",
+      "title": "Форма · скруглённые квадраты",
+      "use": "знак / UI",
+      "group": "form"
+    },
+    {
+      "id": "12-form-hex",
+      "title": "Форма · шестиугольники",
+      "use": "техдок / инженерия",
+      "group": "form"
+    },
+    {
+      "id": "13-form-ribbon",
+      "title": "Форма · лента с иконками",
+      "use": "бланк / шапка",
+      "group": "form"
+    },
+    {
+      "id": "14-form-helix",
+      "title": "Форма · двойная спираль",
+      "use": "знак / презентации",
+      "group": "form"
+    },
+    {
+      "id": "15-form-polyline",
+      "title": "Форма · техполилиния",
+      "use": "техдок / схема",
+      "group": "form"
+    },
+    {
+      "id": "16-form-timeline",
+      "title": "Форма · timeline с рисками",
+      "use": "презентация / отчёт",
+      "group": "form"
+    },
+    {
+      "id": "17-form-overlap",
+      "title": "Форма · пересекающиеся кольца",
+      "use": "знак / брендбук",
+      "group": "form"
+    },
+    {
+      "id": "18-form-vertical",
+      "title": "Форма · вертикальный поток",
+      "use": "обложка / боковая колонка",
+      "group": "form"
+    },
+    {
+      "id": "19-type-header",
+      "title": "Шрифт · шапка (mark + слово)",
+      "use": "website header",
+      "group": "type"
+    },
+    {
+      "id": "20-type-condensed",
+      "title": "Шрифт · узкий индустриальный",
+      "use": "документы / КП",
+      "group": "type"
+    },
+    {
+      "id": "21-type-light",
+      "title": "Шрифт · лёгкий геометрический",
+      "use": "бланк / сайт",
+      "group": "type"
+    },
+    {
+      "id": "22-type-stacked",
+      "title": "Шрифт · стек под знаком",
+      "use": "обложка / презентация",
+      "group": "type"
+    },
+    {
+      "id": "23-type-badge",
+      "title": "Шрифт · бейдж-капсула",
+      "use": "сайт / CTA-зона",
+      "group": "type"
+    },
+    {
+      "id": "24-type-serif-wave",
+      "title": "Шрифт · антиква + волна",
+      "use": "бланк / подпись",
+      "group": "type"
+    },
+    {
+      "id": "25-app-favicon",
+      "title": "Фавикон · 4 иконки",
+      "use": "браузер / ярлык",
+      "group": "app"
+    },
+    {
+      "id": "26-app-header",
+      "title": "Шапка сайта · rich mark",
+      "use": "website header",
+      "group": "app"
+    },
+    {
+      "id": "27-app-letterhead",
+      "title": "Фирменный бланк A4 (верх)",
+      "use": "договоры / КП",
+      "group": "app"
+    },
+    {
+      "id": "28-app-footer",
+      "title": "Подвал документа",
+      "use": "счета / акты / PDF",
+      "group": "app"
+    },
+    {
+      "id": "29-app-social",
+      "title": "Аватар · тёмный rich",
+      "use": "Telegram / слайды",
+      "group": "app"
+    },
+    {
+      "id": "30-app-stamp",
+      "title": "Штамп · печать с иконками",
+      "use": "закрывающие / согласование",
+      "group": "app"
+    }
+  ]
+}

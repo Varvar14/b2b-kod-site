@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 140" width="480" height="140" fill="none">
+  <rect width="480" height="140" fill="#FFFFFF"/>
+  
+      
+  <path d="M20 48 C70 20, 110 76, 150 48 S230 20, 270 48 S350 76, 172 48" stroke="#1F6B4F" stroke-width="2.4" fill="none"/>
+  <path d="M20 54 C70 26, 110 82, 150 54 S230 26, 270 54 S350 82, 172 54" stroke="#6BB89A" stroke-width="1.4" opacity="0.55" fill="none"/>
+      <circle cx="36" cy="48" r="13" fill="#FFFFFF" stroke="#10261C" stroke-width="1.5"/><g transform="translate(36,48) scale(0.55)" stroke="#10261C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M-10 -2 L-6 -6 L-1 -6 L2 -3"/>
+    <path d="M10 -2 L6 -6 L1 -6 L-2 -3"/>
+    <path d="M-8 2 C-5 6, 5 6, 8 2"/>
+    <path d="M-4 0 L-2 3 L1 1 L4 4 L6 1"/>
+  </g><circle cx="76" cy="48" r="13" fill="#FFFFFF" stroke="#1F6B4F" stroke-width="1.5"/><g transform="translate(76,48) scale(0.55)" stroke="#1F6B4F" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <rect x="-9" y="-8" width="18" height="16" rx="1.5"/>
+    <path d="M-6 -3h8M-6 1h11M-6 5h5" stroke-width="2"/>
+  </g><circle cx="116" cy="48" r="13" fill="#FFFFFF" stroke="#1F6B4F" stroke-width="1.5"/><g transform="translate(116,48) scale(0.55)" stroke="#1F6B4F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M-6 -9 L4 -9 L8 -5 L8 9 L-6 9 Z"/>
+    <path d="M4 -9 L4 -5 L8 -5"/>
+    <path d="M-3 -2h8M-3 2h8M-3 6h5"/>
+  </g><circle cx="156" cy="48" r="13" fill="#FFFFFF" stroke="#10261C" stroke-width="1.5"/><g transform="translate(156,48) scale(0.55)" fill="none" stroke="#10261C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-4 -8 L-4 8"/>
+    <path d="M-4 -8 L4 -8 C7 -8 8 -5 8 -2.5 C8 1 -4 1 -4 1"/>
+    <path d="M-7 3h10M-7 6.5h10"/>
+  </g>
+      <text x="190" y="58" fill="#10261C" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="300" letter-spacing="0.1em">Б2Б-код</text>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120" fill="none">
+  <rect width="520" height="120" fill="#FFFFFF"/>
+  
+      <circle cx="28" cy="48" r="14" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.6"/><g transform="translate(28,48) scale(0.62)" stroke="#0B1F3A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M-10 -2 L-6 -6 L-1 -6 L2 -3"/>
+    <path d="M10 -2 L6 -6 L1 -6 L-2 -3"/>
+    <path d="M-8 2 C-5 6, 5 6, 8 2"/>
+    <path d="M-4 0 L-2 3 L1 1 L4 4 L6 1"/>
+  </g><circle cx="68" cy="48" r="14" fill="#FFFFFF" stroke="#1E4B8C" stroke-width="1.6"/><g transform="translate(68,48) scale(0.62)" stroke="#1E4B8C" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <rect x="-9" y="-8" width="18" height="16" rx="1.5"/>
+    <path d="M-6 -3h8M-6 1h11M-6 5h5" stroke-width="2"/>
+  </g><circle cx="108" cy="48" r="14" fill="#FFFFFF" stroke="#1E4B8C" stroke-width="1.6"/><g transform="translate(108,48) scale(0.62)" stroke="#1E4B8C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M-6 -9 L4 -9 L8 -5 L8 9 L-6 9 Z"/>
+    <path d="M4 -9 L4 -5 L8 -5"/>
+    <path d="M-3 -2h8M-3 2h8M-3 6h5"/>
+  </g><circle cx="148" cy="48" r="14" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.6"/><g transform="translate(148,48) scale(0.62)" fill="none" stroke="#0B1F3A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-4 -8 L-4 8"/>
+    <path d="M-4 -8 L4 -8 C7 -8 8 -5 8 -2.5 C8 1 -4 1 -4 1"/>
+    <path d="M-7 3h10M-7 6.5h10"/>
+  </g>
+      <path d="M42 48h16M82 48h16M122 48h16" stroke="#5B7FB5" stroke-width="1.5"/>
+      <text x="180" y="58" font-family="Arial Black, Arial, sans-serif" font-size="32" font-weight="900" letter-spacing="-0.04em">
+        <tspan fill="#0B1F3A">Б</tspan><tspan fill="#1E4B8C">2</tspan><tspan fill="#0B1F3A">Б-код</tspan>
+      </text>
+      <text x="180" y="82" fill="#5B7FB5" font-family="Arial, sans-serif" font-size="11" letter-spacing="0.14em">ПОТОК ИСПОЛНЕНИЯ СДЕЛКИ</text>
+</svg>

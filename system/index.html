@@ -3,20 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>B2B-System – подключить платформу от сделки до денег</title>
+    <title>B2B-System – открыть Demo: от сделки до денег без слепых зон</title>
     <meta
       name="description"
-      content="B2B-System: сделка становится проектом, документы и деньги из 1С – на одном экране. Тарифы, попробовать и подключить."
+      content="Сначала Demo: сделка → проект → документы и деньги из 1С. Не CRM и не бухгалтерия. Потом счёт и внедрение – если контур подошёл."
     />
     <link rel="icon" type="image/svg+xml" href="/b2b-kod-site/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&family=Manrope:wght@500;600;700;800&family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap"
       rel="stylesheet"
-    />
-    <script type="module" crossorigin src="/b2b-kod-site/assets/main-DL-cxiDR.js"></script>
-    <link rel="stylesheet" crossorigin href="/b2b-kod-site/assets/main-D3BLuoF8.css">
+    />
+    <script type="module" crossorigin src="/b2b-kod-site/assets/modulepreload-polyfill-P2Xu9kJm.js"></script>
+    <script type="module" crossorigin src="/b2b-kod-site/assets/main-Bvwa8G87.js"></script>
+    <link rel="stylesheet" crossorigin href="/b2b-kod-site/assets/main-CHj4KMJC.css">
   </head>
   <body>
     <div class="page-bg" aria-hidden="true">
@@ -29,8 +30,8 @@
     <header class="site-header">
       <div class="site-header__inner">
         <a class="brand brand--logo" href="../">
-          <img src="/b2b-kod-site/logos/mark-chain.svg" alt="" width="28" height="28" />
-          Б2Б&#8209;<span>код</span>
+          <img src="/b2b-kod-site/logos/mark-flow.svg" alt="" width="28" height="28" />
+          Б2Б-<span>код</span>
         </a>
         <button
           class="nav-toggle"
@@ -45,35 +46,68 @@
         <nav class="nav" id="site-nav" data-nav>
           <a href="../">Компания</a>
           <a href="./" aria-current="page">B2B-System</a>
+          <a href="#workspace">Как выглядит</a>
           <a href="#pricing">Тарифы</a>
-          <a href="../logos/">Лого</a>
-          <a href="#connect">Подключить</a>
+          <a href="https://system.b2bcode.ru" target="_blank" rel="noopener">Демо</a>
+          <a href="#connect">Счёт</a>
         </nav>
       </div>
     </header>
 
     <main>
-      <section class="hero">
+      <section class="hero hero--sell">
         <div class="shell">
           <div class="hero__glass reveal">
-            <h1 class="hero__brand">B2B&#8209;<span>System</span></h1>
-            <p class="hero__slogan">Бизнес без слепых зон</p>
+            <p class="hero__eyebrow">Продукт Б2Б-код · Demo first</p>
+            <h1 class="hero__brand">B2B-<span>System</span></h1>
             <p class="hero__lead">
-              Результат для собственника: каждый объект под контролем – задачи,
-              техника, документы и долг из 1С без ручной охоты по чатам.
+              После «сделка выиграна» вы теряете картину. Demo показывает контур
+              до денег.
             </p>
             <p class="hero__sub">
-              Платформа закрывает разрыв между «сделка выиграна» и реальным
-              исполнением. Не заменяем 1С и не продаём клон CRM – даём операционную
-              оболочку компании. Можно подключить и попробовать.
+              Объект, задачи, документы и чтение 1С в одном маршруте. Не замена CRM
+              и не бухгалтерия – операционная оболочка поверх того, что уже есть.
             </p>
             <div class="hero__actions">
-              <a class="btn btn--primary" href="https://system.b2bcode.ru" target="_blank" rel="noopener"
-                >Попробовать</a
+              <a
+                class="btn btn--primary"
+                href="https://system.b2bcode.ru"
+                target="_blank"
+                rel="noopener"
+                >Открыть Demo</a
               >
-              <a class="btn btn--ghost" href="#connect">Подключить / купить</a>
-              <a class="btn btn--ghost" href="#pricing">Смотреть прайс</a>
+              <a class="btn btn--ghost" href="#connect">Получить счёт</a>
+              <a class="btn btn--ghost" href="#workspace">Как выглядит внутри</a>
             </div>
+            <p class="hero__micro">1С не переписываем · можно сначала посмотреть Demo</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="not-us">
+        <div class="shell">
+          <div class="section__head">
+            <span class="section__label">Чем не являемся</span>
+            <h2 class="section__title">Снимаем страх «ещё одной системы вместо всего»</h2>
+            <p class="section__text">
+              Если нужна только воронка – лучше amoCRM. 1С не заменяем и в неё не
+              пишем: деньги читаем. Торговый склад не делаем. Продаём контур
+              исполнения после выигранной сделки.
+            </p>
+          </div>
+          <div class="not-us">
+            <article class="not-us__item glass">
+              <strong>Не amoCRM / не воронка</strong>
+              <p>Воронку не подменяем. Связываем продажу с запуском проекта.</p>
+            </article>
+            <article class="not-us__item glass">
+              <strong>Не 1С и не бухгалтерия</strong>
+              <p>1С остаётся master денег. Бухгалтерию не ломаем.</p>
+            </article>
+            <article class="not-us__item glass">
+              <strong>Не торговый склад</strong>
+              <p>Нет заказов покупателя «как в МойСклад». Есть объекты и активы.</p>
+            </article>
           </div>
         </div>
       </section>
@@ -81,59 +115,202 @@
       <section class="section" id="pain">
         <div class="shell">
           <div class="section__head">
-            <span class="section__label">Что ломает маржу</span>
-            <h2 class="section__title">Проблемы, которые платформа убирает с маршрута</h2>
+            <span class="section__label">Мы слышим вас</span>
+            <h2 class="section__title">Боли, из-за которых вы уже смотрите Demo</h2>
+            <p class="section__text">
+              Каждый тезис – ответ на то, что ломает управляемость после продажи.
+              Узнаёте себя – откройте Demo и проверьте контур на стенде.
+            </p>
           </div>
           <div class="problem-grid">
             <article class="problem-card glass">
-              <span class="problem-card__tag">До</span>
-              <h3>Продажи и исполнение живут в разных мирах</h3>
+              <span class="problem-card__tag">Ваша боль</span>
+              <h3>«Выиграно» – и дальше тишина</h3>
               <p>
-                Менеджер закрыл сделку – дальше Excel, звонки и «кто на объекте».
-                Собственник не видит цепочку до денег.
+                Менеджер закрыл сделку. Дальше Excel, звонки и «кто на объекте».
+                Вы узнаёте о срыве, когда уже поздно.
               </p>
-              <p class="problem-card__result">После: выигранная сделка запускает проект по шаблону процесса.</p>
+              <p class="problem-card__result">Решение: выигранная сделка запускает проект по шаблону – без ручной сборки.</p>
             </article>
             <article class="problem-card glass">
-              <span class="problem-card__tag">До</span>
-              <h3>Согласования и комментарии тонут</h3>
+              <span class="problem-card__tag">Ваша боль</span>
+              <h3>Счета тонут в переписке</h3>
               <p>
-                Счёт «висит» в переписке, бухгалтер не видит контекст объекта,
-                инициатор не узнаёт об оплате вовремя.
+                Согласование «висит» в мессенджере. Бухгалтер не видит объект,
+                инициатор не знает об оплате, закрывающие теряются.
               </p>
-              <p class="problem-card__result">После: счета и закрывающие на проекте, маршрут согласования с уведомлениями.</p>
+              <p class="problem-card__result">Решение: счета и акты на карточке проекта, маршрут с уведомлениями в Telegram.</p>
             </article>
             <article class="problem-card glass">
-              <span class="problem-card__tag">До</span>
-              <h3>Техника и загрузка – в голове диспетчера</h3>
+              <span class="problem-card__tag">Ваша боль</span>
+              <h3>Парк и загрузка – в голове диспетчера</h3>
               <p>
-                Неясно, какая единица где, у кого и сколько приносит.
-                Простои обнаруживаются поздно.
+                Неясно, какая единица где и сколько приносит. Простои всплывают
+                на планёрке, а не в момент срыва.
               </p>
-              <p class="problem-card__result">После: склад активов и история единицы в связке с объектами.</p>
-            </article>
-            <article class="problem-card glass">
-              <span class="problem-card__tag">До</span>
-              <h3>Решения руководства запаздывают</h3>
-              <p>
-                Нет единой картины просрочек, долгов и узких мест.
-                Статистика собирается вручную к совещанию.
-              </p>
-              <p class="problem-card__result">После: статусы работы компании доступны без «свести таблицу к пятнице».</p>
+              <p class="problem-card__result">Решение: склад активов в связке с объектами – история и загрузка на виду.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section section--tight" id="chain">
+      <section class="section section--tight" id="workspace">
         <div class="shell">
           <div class="section__head">
-            <span class="section__label">Как получаем результат</span>
-            <h2 class="section__title">Пять шагов без разрыва</h2>
+            <span class="section__label">Внутри рабочей среды</span>
+            <h2 class="section__title">Как это выглядит, когда вы уже работаете в B2B-System</h2>
             <p class="section__text">
-              Ценность не в отдельном модуле, а в связке. 1С остаётся источником
-              денег – платформа показывает их статус на объекте. Нет данных –
-              честная «дыра», не выдуманная цифра.
+              Ниже – схема UI контура исполнения. Факт интерфейса – в Demo:
+              объект, задачи, документы и деньги из 1С в одном продукте.
+            </p>
+          </div>
+
+          <div class="showcase">
+            <article class="showcase__row">
+              <div class="showcase__copy">
+                <span class="showcase__eyebrow">Экран 01 · Проекты</span>
+                <h3>Все объекты – плитками, не в десяти файлах</h3>
+                <p class="showcase__pain">Боль: «Не понимаю, что горит, пока не спрошу у всех».</p>
+                <p>
+                  На одном экране статусы, прогресс и ответственность. Просрочка
+                  видна до совещания – вы заходите и сразу знаете, куда звонить.
+                </p>
+                <ul class="showcase__list">
+                  <li>Фильтры по статусу и сроку</li>
+                  <li>Прогресс этапа без Excel</li>
+                  <li>Переход в карточку объекта в один клик</li>
+                </ul>
+              </div>
+              <div class="product-stage" aria-label="Плитки проектов">
+                <div class="product-stage__chrome" aria-hidden="true">
+                  <span class="product-stage__dot"></span>
+                  <span class="product-stage__dot"></span>
+                  <span class="product-stage__dot"></span>
+                  <div class="product-stage__url">Проекты · обзор компании</div>
+                </div>
+                <img
+                  class="product-stage__frame"
+                  src="/b2b-kod-site/product/ui-projects-board.jpg"
+                  alt="Плитки объектов B2B-System со статусами"
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+
+            <article class="showcase__row showcase__row--flip">
+              <div class="showcase__copy">
+                <span class="showcase__eyebrow">Экран 02 · Карточка объекта</span>
+                <h3>Дерево процесса + задачи + долг из 1С</h3>
+                <p class="showcase__pain">Боль: «Продажа отдельно, исполнение отдельно, деньги – третьим миром».</p>
+                <p>
+                  Карточка держит этапы шаблона, ответственных и денежную полоску
+                  из 1С. Нет данных – честная дыра, не выдуманная цифра.
+                </p>
+                <ul class="showcase__list">
+                  <li>Этапы с отметками и просрочками</li>
+                  <li>Задачи с дедлайнами и Telegram</li>
+                  <li>Долг / оплаты в контексте объекта</li>
+                </ul>
+              </div>
+              <div class="product-stage" aria-label="Карточка проекта">
+                <div class="product-stage__chrome" aria-hidden="true">
+                  <span class="product-stage__dot"></span>
+                  <span class="product-stage__dot"></span>
+                  <span class="product-stage__dot"></span>
+                  <div class="product-stage__url">Объект · дерево процесса</div>
+                </div>
+                <img
+                  class="product-stage__frame"
+                  src="/b2b-kod-site/product/ui-project-card.jpg"
+                  alt="Карточка объекта: этапы, задачи и долг из 1С"
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+
+            <article class="showcase__row">
+              <div class="showcase__copy">
+                <span class="showcase__eyebrow">Экран 03 · Документы</span>
+                <h3>Согласование счетов там, где живёт объект</h3>
+                <p class="showcase__pain">Боль: «Счёт утонул в чате, акт ищем неделю».</p>
+                <p>
+                  Счета, акты и статусы согласования привязаны к проекту.
+                  Комментарии и решение – в контексте, а не в личной переписке.
+                </p>
+                <ul class="showcase__list">
+                  <li>Статусы: на согласовании / оплачен / отклонён</li>
+                  <li>Маршрут без потери инициатора</li>
+                  <li>Меньше «дожать» вручную</li>
+                </ul>
+              </div>
+              <div class="product-stage" aria-label="Документы и счета">
+                <div class="product-stage__chrome" aria-hidden="true">
+                  <span class="product-stage__dot"></span>
+                  <span class="product-stage__dot"></span>
+                  <span class="product-stage__dot"></span>
+                  <div class="product-stage__url">Документы · согласование</div>
+                </div>
+                <img
+                  class="product-stage__frame"
+                  src="/b2b-kod-site/product/ui-documents.jpg"
+                  alt="Согласование счетов и документов в карточке проекта"
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+
+            <article class="showcase__row showcase__row--flip">
+              <div class="showcase__copy">
+                <span class="showcase__eyebrow">Экран 04 · Пульт собственника</span>
+                <h3>Картина для ЛПР: объекты, задачи, парк, долг</h3>
+                <p class="showcase__pain">Боль: «К пятнице сводим таблицы – уже поздно управлять».</p>
+                <p>
+                  Сводка для решений: что в работе, где просрочки, как загружен
+                  парк, какой долг читается из 1С. Это экран, который хочется
+                  показать партнёру или коллеге из отрасли.
+                </p>
+                <ul class="showcase__list">
+                  <li>KPI без ручной сборки</li>
+                  <li>Активы с привязкой к объектам</li>
+                  <li>Основание рекомендовать систему</li>
+                </ul>
+              </div>
+              <div class="product-stage" aria-label="Дашборд собственника">
+                <div class="product-stage__chrome" aria-hidden="true">
+                  <span class="product-stage__dot"></span>
+                  <span class="product-stage__dot"></span>
+                  <span class="product-stage__dot"></span>
+                  <div class="product-stage__url">Сводка · собственник</div>
+                </div>
+                <img
+                  class="product-stage__frame"
+                  src="/b2b-kod-site/product/ui-owner-dashboard.jpg"
+                  alt="Сводка собственника: KPI, парк и долг из 1С"
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="chain">
+        <div class="shell">
+          <div class="section__head">
+            <span class="section__label">Маршрут без разрыва</span>
+            <h2 class="section__title">От сделки до денег – пять шагов контура</h2>
+            <p class="section__text">
+              Ценность не в отдельном модуле. Demo показывает связку: продажа
+              запускает исполнение, документы не отрываются от объекта, деньги
+              из 1С читаются в контексте – без подмены бухгалтерии.
             </p>
           </div>
           <div class="flow">
@@ -145,115 +322,120 @@
             <article class="flow__item glass">
               <span class="flow__n">02</span>
               <strong>Проект</strong>
-              <p>Объект по отраслевому шаблону: этапы уже описаны, не собираются с нуля.</p>
+              <p>Объект по шаблону: этапы уже есть – не собираются с нуля.</p>
             </article>
             <article class="flow__item glass">
               <span class="flow__n">03</span>
               <strong>Задачи</strong>
-              <p>Каждый шаг – ответственность. Telegram доносит статусы до людей.</p>
+              <p>Каждый шаг – ответственность. Telegram доносит статусы.</p>
             </article>
             <article class="flow__item glass">
               <span class="flow__n">04</span>
               <strong>Документы</strong>
-              <p>Счета, согласование и закрывающие лежат на проекте, не в почте.</p>
+              <p>Счета и закрывающие на проекте, не в почте.</p>
             </article>
             <article class="flow__item glass">
               <span class="flow__n">05</span>
               <strong>Деньги</strong>
-              <p>Чтение 1С: оплаты и долг в контексте объекта для решений собственника.</p>
+              <p>Чтение 1С: оплаты и долг для решений собственника.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section" id="audience">
-        <div class="shell split">
-          <div class="glass panel">
-            <span class="section__label">Для кого</span>
-            <h2 class="section__title">Операционные компании с длинным объектом</h2>
-            <p class="section__text">
-              Аренда и обслуживание техники, монтаж, сервис, инжиниринг на объекте –
-              там, где после продажи идут месяцы исполнения, люди, техника и
-              ежемесячные счета. Если нужна только воронка – вам лучше классическая CRM.
-            </p>
-          </div>
-          <div class="glass panel">
-            <span class="section__label">Экспертная граница</span>
-            <h2 class="section__title" style="font-size: 1.45rem; max-width: none">Чем не подменяем рынок</h2>
-            <p class="section__text">
-              Не замена amoCRM. Не замена 1С и не бухгалтерия. Не торговый склад.
-              Продаём готовый отраслевой процесс исполнения и подключаем его под ваш контур.
-            </p>
+      <section class="section section--tight" id="audience">
+        <div class="shell">
+          <div class="recommend glass">
+            <div>
+              <span class="section__label">Для кого и зачем рекомендовать</span>
+              <h2 class="recommend__title">Если после продажи у вас длинный объект – это ваш контур</h2>
+              <p>
+                МСБ с проектами, людьми, документами и счетами. Не «ещё одна CRM»:
+                если нужна только воронка – лучше amo. Не ломаем 1С. Когда коллега
+                из отрасли жалуется на хаос исполнения – вам есть что показать:
+                экраны выше и реферальные месяцы за рекомендацию.
+              </p>
+            </div>
+            <div class="hero__actions" style="justify-content: flex-end">
+              <a
+                class="btn btn--primary"
+                href="https://system.b2bcode.ru"
+                target="_blank"
+                rel="noopener"
+                >Открыть Demo</a
+              >
+              <a class="btn btn--ghost" href="#pricing">Тарифы и счёт</a>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section section--tight" id="metrics">
+      <section class="section" id="metrics">
         <div class="shell">
           <div class="section__head">
-            <span class="section__label">Польза в цифрах</span>
-            <h2 class="section__title">Измеряем эффект после подключения</h2>
+            <span class="section__label">Честная рамка</span>
+            <h2 class="section__title">Что уже есть – без выдуманных KPI</h2>
             <p class="section__text">
-              Когда кейсы будут готовы – опубликуем факт: время сотрудников,
-              нагрузка задачами, простои из‑за упущенных шагов, скорость решений
-              руководства. Пока – рамка измерения, без фантазии.
+              Нет «−40%» из воздуха и пустых «скоро». Ниже – проверяемое в Demo
+              и в тарифах. Эффект «до/после» считаем только на ваших данных после
+              подключения. Кейсы PSG на сайт не выносим.
             </p>
           </div>
-          <div class="metrics">
+          <div class="metrics metrics--honest">
             <article class="metric glass">
-              <div class="metric__value">–</div>
-              <div class="metric__label">Часы в неделю</div>
-              <p>Сэкономленные на сверках, поиске статусов и «дожать» согласование.</p>
+              <div class="metric__value">1 контур</div>
+              <div class="metric__label">Сделка → проект → документы → деньги</div>
+              <p>Маршрут исполнения после «выиграно» – смотрите на стенде.</p>
             </article>
             <article class="metric glass">
-              <div class="metric__value">–</div>
-              <div class="metric__label">Задачи / сотрудник</div>
-              <p>Прозрачная нагрузка и доля просрочек до и после запуска.</p>
+              <div class="metric__value">1С master</div>
+              <div class="metric__label">Бухгалтерию не ломаем</div>
+              <p>Деньги читаем из 1С. Пишем только по согласованному контуру.</p>
             </article>
             <article class="metric glass">
-              <div class="metric__value">–</div>
-              <div class="metric__label">Простои</div>
-              <p>Дни простоя из‑за упущенных задач, документов и неназначенной техники.</p>
+              <div class="metric__value">от 9&nbsp;900&nbsp;₽</div>
+              <div class="metric__label">Месяц · тарифы ниже</div>
+              <p>Счёт после Demo. Внедрение – отдельно, без сюрпризов в подписке.</p>
             </article>
             <article class="metric glass">
-              <div class="metric__value">–</div>
-              <div class="metric__label">Время решения</div>
-              <p>Как быстро ЛПР видит отклонения и принимает решение по факту.</p>
+              <div class="metric__value">реферал</div>
+              <div class="metric__label">Месяцы вам и другу</div>
+              <p>После оплаты – не «бонус за клик», а программа для рекомендаций.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section" id="core">
+      <section class="section section--tight" id="core">
         <div class="shell">
           <div class="section__head">
-            <span class="section__label">Что входит</span>
-            <h2 class="section__title">Ядро, которое даёт результат</h2>
+            <span class="section__label">Что покупаете</span>
+            <h2 class="section__title">Ядро результата – не каталог галочек</h2>
           </div>
           <div class="extras">
             <article class="extra glass">
               <strong>Задачи и проекты</strong>
-              <p>Плитки объектов и карточка с деревом процессов – этап и просрочка без «открыть 10 файлов».</p>
+              <p>Плитки объектов и дерево процессов – этап и просрочка без десяти файлов.</p>
             </article>
             <article class="extra glass">
               <strong>Документы и счета</strong>
-              <p>Согласование и закрывающие в контексте проекта – меньше потерянных решений.</p>
+              <p>Согласование в контексте проекта – меньше потерянных решений.</p>
             </article>
             <article class="extra glass">
               <strong>1С и Telegram</strong>
-              <p>Деньги читаем из 1С. Люди получают задачи и статусы там, где уже отвечают.</p>
+              <p>Деньги читаем из 1С. Люди получают статусы там, где уже отвечают.</p>
             </article>
             <article class="extra glass">
               <strong>Склад активов</strong>
-              <p>Где единица, у кого, на каком объекте – база для загрузки парка.</p>
+              <p>Где единица, у кого, на каком объекте – база загрузки парка.</p>
             </article>
             <article class="extra glass">
               <strong>CRM → исполнение</strong>
               <p>Продажа связана с запуском проекта, а не обрывается на «выиграно».</p>
             </article>
             <article class="extra glass">
-              <strong>Отраслевые шаблоны</strong>
-              <p>Готовый процесс вместо месяцев настройки конструктора «с нуля».</p>
+              <strong>Шаблоны процессов</strong>
+              <p>Универсальное дерево под вашу компанию – без привязки к одной отрасли.</p>
             </article>
           </div>
         </div>
@@ -265,15 +447,16 @@
             <span class="section__label">Прайс</span>
             <h2 class="section__title">Тарифы подписки</h2>
             <p class="section__text">
-              Цена за компанию с лимитом пользователей. Оплата за год – базовая ставка.
-              Помесячно – на 20% дороже. Внедрение оплачивается отдельно.
+              Цена за компанию с лимитом пользователей. База – помесячная оплата.
+              За полгода −10%, за год −20%. Внедрение оплачивается отдельно.
             </p>
           </div>
 
           <div class="pricing-bar glass">
             <div class="switch" role="group" aria-label="Период оплаты">
-              <button type="button" data-billing="yearly" aria-pressed="true">За год</button>
-              <button type="button" data-billing="monthly" aria-pressed="false">Помесячно</button>
+              <button type="button" data-billing="monthly" aria-pressed="true">Помесячно</button>
+              <button type="button" data-billing="halfyear" aria-pressed="false">6 мес (−10%)</button>
+              <button type="button" data-billing="yearly" aria-pressed="false">Год (−20%)</button>
             </div>
             <p class="section__text" style="margin: 0; max-width: 28rem">
               Доп. пользователь – 890 ₽/мес. Размещение на сервере клиента – по запросу.
@@ -285,7 +468,7 @@
               <h3 class="price-card__name">Команда</h3>
               <p class="price-card__users">до 10 пользователей</p>
               <div class="price-card__amount" data-amount>9 900 ₽</div>
-              <p class="price-card__period" data-period>в месяц при оплате за год</p>
+              <p class="price-card__period" data-period>в месяц</p>
               <ul>
                 <li>Задачи и проекты по шаблонам</li>
                 <li>CRM-контур</li>
@@ -293,14 +476,14 @@
                 <li>Telegram-бот</li>
                 <li>Базовая ИИ-квота</li>
               </ul>
-              <a class="btn btn--ghost btn--block" href="#connect">Купить</a>
+              <a class="btn btn--ghost btn--block" href="#connect">Получить счёт</a>
             </article>
 
             <article class="price-card glass price-card--featured" data-plan="business">
               <h3 class="price-card__name">Бизнес</h3>
               <p class="price-card__users">до 25 пользователей</p>
               <div class="price-card__amount" data-amount>22 900 ₽</div>
-              <p class="price-card__period" data-period>в месяц при оплате за год</p>
+              <p class="price-card__period" data-period>в месяц</p>
               <ul>
                 <li>Всё из «Команды»</li>
                 <li>Чтение 1С</li>
@@ -308,28 +491,28 @@
                 <li>Склад активов</li>
                 <li>Роли и расширенная ИИ-квота</li>
               </ul>
-              <a class="btn btn--primary btn--block" href="#connect">Купить</a>
+              <a class="btn btn--primary btn--block" href="#connect">Получить счёт</a>
             </article>
 
-            <article class="price-card glass" data-plan="industry">
-              <h3 class="price-card__name">Отрасль</h3>
-              <p class="price-card__users">аренда техники · до 25</p>
-              <div class="price-card__amount" data-amount>27 900 ₽</div>
-              <p class="price-card__period" data-period>в месяц при оплате за год</p>
+            <article class="price-card glass" data-plan="unlimited">
+              <h3 class="price-card__name">Безлимит</h3>
+              <p class="price-card__users">все модули · до 25</p>
+              <div class="price-card__amount" data-amount>39 900 ₽</div>
+              <p class="price-card__period" data-period>в месяц</p>
               <ul>
-                <li>Всё из «Бизнеса»</li>
-                <li>Отраслевое дерево процессов</li>
-                <li>Реестр техники с историей</li>
-                <li>Документы по объекту</li>
-                <li>Отчёты по загрузке парка</li>
+                <li>База + все модули</li>
+                <li>CRM, 1С, склад, коммуникации</li>
+                <li>ИИ без жёсткой квоты (fair use)</li>
+                <li>Аналитика и документы продаж</li>
+                <li>Универсальный ERP-контур</li>
               </ul>
-              <a class="btn btn--ghost btn--block" href="#connect">Купить</a>
+              <a class="btn btn--ghost btn--block" href="#connect">Получить счёт</a>
             </article>
 
             <article class="price-card glass" data-plan="corp">
               <h3 class="price-card__name">Корпоративный</h3>
               <p class="price-card__users">от 50 пользователей</p>
-              <div class="price-card__amount" data-amount>от 750 ₽</div>
+              <div class="price-card__amount" data-amount>от 890 ₽</div>
               <p class="price-card__period" data-period>за пользователя в месяц</p>
               <ul>
                 <li>Индивидуальный SLA</li>
@@ -354,6 +537,357 @@
               <strong>Стартовая скидка</strong>
               <p>40% на 12 месяцев первым клиентам – в обмен на измерение эффекта и кейс.</p>
             </article>
+          </div>
+
+          <div class="compare glass" id="modules">
+            <div class="section__head" style="margin-bottom: 1rem">
+              <span class="section__label">Модули</span>
+              <h3 class="compare__title">База и подключаемый функционал</h3>
+              <p class="section__text">
+                База – обязательное ядро исполнения. Остальное подключается за доплату.
+                Полный каталог и правила – в коммерческом предложении; ниже ориентир прайса.
+              </p>
+            </div>
+            <div class="compare__scroll" tabindex="0">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Пакет / модуль</th>
+                    <th scope="col">Состав кратко</th>
+                    <th scope="col">₽/мес</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="compare-table__us">
+                    <th scope="row">База (до 10 / до 25)</th>
+                    <td>Задачи, проекты, шаблоны, документы, роли, Telegram-бот</td>
+                    <td>7 900 / 12 900</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">CRM</th>
+                    <td>Сделки, воронка, «выиграна → проект»</td>
+                    <td>3 900</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Финансы + 1С</th>
+                    <td>Счета на проекте, согласование, чтение 1С</td>
+                    <td>5 900</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Склад активов</th>
+                    <td>Реестр, движения, история единицы</td>
+                    <td>3 900</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">ИИ Старт / Про / Безлимит</th>
+                    <td>Квоты голоса и запросов → без жёсткой квоты</td>
+                    <td>2 900 / 6 900 / 14 900</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Коммуникации</th>
+                    <td>Почта, WhatsApp, Telegram Business, календари</td>
+                    <td>4 900</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Контроль качества</th>
+                    <td>Звонки, НК, оценка разговоров</td>
+                    <td>5 900</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Документы продаж / Аналитика / Казначейство</th>
+                    <td>КП и договоры / отчёты / платёжный контур</td>
+                    <td>2 900 / 1 900 / 3 900</td>
+                  </tr>
+                  <tr class="compare-table__us">
+                    <th scope="row">Полный безлимит (до 25 польз.)</th>
+                    <td>База + все модули, включая ИИ без квоты (fair use)</td>
+                    <td>39 900</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="compare__caption">
+              Продукт — универсальный ERP для МСБ. Отраслевые разделы не в прайсе: появятся,
+              если по клиентам проявится крупный сегмент. Не входит в безлимит: внедрение,
+              миграция amoCRM, коробка, корп-SLA. В 1С не пишем. Торговый склад не делаем.
+              Скидки 6 мес −10%, год −20%.
+            </p>
+          </div>
+
+          <div class="referral glass" id="referral">
+            <div class="section__head" style="margin-bottom: 1rem">
+              <span class="section__label">Реферальная программа</span>
+              <h3 class="compare__title">Приведи друга – получи месяцы</h3>
+              <p class="section__text">
+                Для платящих клиентов. Друг должен быть новым юрлицом (другой ИНН),
+                оплатить подписку и не оформить возврат 30 дней. Партнёры-интеграторы
+                в эту программу не входят – у них отдельный %.
+              </p>
+            </div>
+            <div class="impl-grid">
+              <article class="impl-card glass">
+                <h3>Вам</h3>
+                <div class="impl-card__price">+1 месяц</div>
+                <p>За каждого друга. Если друг сразу оплатил год – вам +2 месяца. Не больше +6 месяцев за календарный год (без пожизненного статуса).</p>
+              </article>
+              <article class="impl-card glass">
+                <h3>Другу</h3>
+                <div class="impl-card__price">+1 месяц</div>
+                <p>К первой оплаченной подписке – на любом тарифе Команда / Бизнес / Безлимит.</p>
+              </article>
+              <article class="impl-card glass">
+                <h3>Пожизненно</h3>
+                <div class="impl-card__price">10 / 15 / 20</div>
+                <p>10 друзей – пожизненно «Команда». 15 – «Бизнес». 20 – «Безлимит». Допы сверх квоты по правилам тарифа.</p>
+              </article>
+            </div>
+            <p class="compare__caption">
+              В расчётах экономики: один реферал на тарифе «Бизнес» обходится ≈ 35–53 тыс. ₽
+              подарками против сотен тысяч у контекстной рекламы; при 30% рефералов в базе
+              точка безубыточности почти не сдвигается (см. внутренний документ 02d).
+            </p>
+          </div>
+
+          <div class="compare glass" id="compare">
+            <div class="section__head" style="margin-bottom: 1rem">
+              <span class="section__label">Рынок</span>
+              <h3 class="compare__title">Сравнение с конкурентами</h3>
+              <p class="section__text">
+                Эталон – <strong>15 пользователей</strong>, ₽ в месяц на компанию при оплате
+                за год (где у вендора есть годовая скидка). В колонке «Страница тарифов» –
+                прямая ссылка на прайс конкурента. Срез: ноябрь 2026. Без внедрения.
+              </p>
+            </div>
+            <div class="compare__scroll" tabindex="0">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Продукт</th>
+                    <th scope="col">Страница тарифов</th>
+                    <th scope="col">Экв. ₽/мес при годе</th>
+                    <th scope="col">₽/польз.</th>
+                    <th scope="col">Заметка</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="compare-table__us">
+                    <th scope="row">B2B-System · Бизнес</th>
+                    <td><a href="#pricing">Тарифы на этой странице</a></td>
+                    <td>22 900</td>
+                    <td>1 527</td>
+                    <td>Как на карточках выше · при оплате за год</td>
+                  </tr>
+                  <tr class="compare-table__us">
+                    <th scope="row">B2B-System · Безлимит</th>
+                    <td><a href="#pricing">Тарифы на этой странице</a></td>
+                    <td>31 920</td>
+                    <td>2 128</td>
+                    <td>Все модули · год −20% · универсальный ERP</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Битрикс24 Стандартный</th>
+                    <td>
+                      <a
+                        href="https://www.bitrix24.ru/prices/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >bitrix24.ru/prices</a
+                      >
+                    </td>
+                    <td>5 590</td>
+                    <td>373</td>
+                    <td>До 50 пользователей · год −20%</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Битрикс24 Профессиональный</th>
+                    <td>
+                      <a
+                        href="https://www.bitrix24.ru/prices/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >bitrix24.ru/prices</a
+                      >
+                    </td>
+                    <td>11 190</td>
+                    <td>746</td>
+                    <td>До 100 пользователей · год −20%</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Аспро.Cloud Бизнес</th>
+                    <td>
+                      <a
+                        href="https://aspro.cloud/prices/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >aspro.cloud/prices</a
+                      >
+                    </td>
+                    <td>10 392</td>
+                    <td>693</td>
+                    <td>Пакет на 15 · год −20% · склад +2 000 ₽</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">amoCRM Расширенный</th>
+                    <td>
+                      <a
+                        href="https://new.amocrm.ru/buy/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >new.amocrm.ru/buy</a
+                      >
+                    </td>
+                    <td>19 485</td>
+                    <td>1 299</td>
+                    <td>За пользователя · оплата от 6 мес.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">amoCRM Профессиональный</th>
+                    <td>
+                      <a
+                        href="https://new.amocrm.ru/buy/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >new.amocrm.ru/buy</a
+                      >
+                    </td>
+                    <td>26 985</td>
+                    <td>1 799</td>
+                    <td>За пользователя · оплата от 6 мес.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Мегаплан Расширенный</th>
+                    <td>
+                      <a
+                        href="https://megaplan.ru/price/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >megaplan.ru/price</a
+                      >
+                    </td>
+                    <td>9 450</td>
+                    <td>630</td>
+                    <td>За пользователя · год −30%</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">ПланФикс Бизнес</th>
+                    <td>
+                      <a
+                        href="https://planfix.ru/prices/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >planfix.ru/prices</a
+                      >
+                    </td>
+                    <td>9 150</td>
+                    <td>610</td>
+                    <td>За сотрудника · год ≈ −21%</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Pyrus Облачный</th>
+                    <td>
+                      <a
+                        href="https://pyrus.com/ru/pricing"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >pyrus.com/ru/pricing</a
+                      >
+                    </td>
+                    <td>6 225</td>
+                    <td>415</td>
+                    <td>За пользователя · год ≈ −17%</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Первая Форма</th>
+                    <td>
+                      <a
+                        href="https://1forma.ru/buy"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >1forma.ru/buy</a
+                      >
+                    </td>
+                    <td>14 850</td>
+                    <td>990</td>
+                    <td>Мин. 15 лицензий · именная за год</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">ELMA365 Standard</th>
+                    <td>
+                      <a
+                        href="https://elma365.com/ru/prices/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >elma365.com/ru/prices</a
+                      >
+                    </td>
+                    <td>23 333</td>
+                    <td>1 556</td>
+                    <td>Мин. 20 лицензий · ≈14 000 ₽/год за лиц.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Простой бизнес VIP</th>
+                    <td>
+                      <a
+                        href="https://www.prostoy.ru/price"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >prostoy.ru/price</a
+                      >
+                    </td>
+                    <td>4 990</td>
+                    <td>333</td>
+                    <td>За компанию без лимита сотрудников</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">КОМЕТУМ Проф</th>
+                    <td>
+                      <a
+                        href="https://kometum.ru/pricing"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >kometum.ru/pricing</a
+                      >
+                    </td>
+                    <td>5 112</td>
+                    <td>341</td>
+                    <td>Отрасль: аренда спецтехники · год −20%</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">РентМаркет</th>
+                    <td>
+                      <a
+                        href="https://xn--80ajbtiftepf.xn--p1ai/#тарифы"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >рентмаркет.рф → тарифы</a
+                      >
+                    </td>
+                    <td>16 000</td>
+                    <td>1 067</td>
+                    <td>Середина линейки · плюс 60–120 тыс. ₽ разово</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">ТРАНСБАЗА</th>
+                    <td>
+                      <a
+                        href="https://trans-baza.ru/for-contractors"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >trans-baza.ru/for-contractors</a
+                      >
+                    </td>
+                    <td>15 000–37 500</td>
+                    <td>1 000–2 500</td>
+                    <td>180–450 тыс. ₽/год с внедрением · за филиал</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="compare__caption">
+              Каждая ссылка открывает страницу тарифов вендора в новой вкладке. Перед
+              договором перепроверьте актуальный прайс – вендоры меняют цены. Мы не
+              заменяем amoCRM и 1С: сравниваем стоимость владения для операционной компании.
+            </p>
           </div>
 
           <div class="note">
@@ -385,9 +919,9 @@
               <p>Дерево процессов под вас, подключение чтения 1С, роли.</p>
             </article>
             <article class="impl-card glass">
-              <h3>Отраслевой</h3>
+              <h3>Расширенный</h3>
               <div class="impl-card__price">190 000 ₽</div>
-              <p>Реестр техники, перенос данных, сопровождение первого месяца и закладка метрик эффекта.</p>
+              <p>Глубокая настройка процессов, склад активов, перенос данных, сопровождение первого месяца.</p>
             </article>
           </div>
         </div>
@@ -396,15 +930,15 @@
       <section class="section" id="connect">
         <div class="shell split">
           <div class="glass panel">
-            <span class="section__label">Подключить</span>
-            <h2 class="section__title">Попробуйте или оформите подключение</h2>
+            <span class="section__label">Счёт после Demo</span>
+            <h2 class="section__title">Контур подошёл – запросите счёт</h2>
             <p class="section__text">
-              «Попробовать» – вход на платформу. «Купить / подключить» – заявка:
-              тариф, срок запуска и внедрение под ваш контур.
+              Сначала Demo. Если подходит – напишите тариф, число пользователей
+              и есть ли 1С. Подберём срок запуска и внедрение без давления «купить сейчас».
             </p>
             <div class="hero__actions" style="margin-top: 1.25rem">
               <a class="btn btn--primary" href="https://system.b2bcode.ru" target="_blank" rel="noopener"
-                >Попробовать</a
+                >Открыть Demo</a
               >
               <a class="btn btn--ghost" href="#pricing">К прайсу</a>
             </div>
@@ -432,7 +966,7 @@
                 <option value="Не выбран">Пока не знаю</option>
                 <option value="Команда">Команда</option>
                 <option value="Бизнес">Бизнес</option>
-                <option value="Отрасль">Отрасль: аренда техники</option>
+                <option value="Безлимит">Безлимит</option>
                 <option value="Корпоративный">Корпоративный</option>
               </select>
             </label>
@@ -443,20 +977,36 @@
                 placeholder="Простои, долг по объектам, нагрузка команды, скорость решений…"
               ></textarea>
             </label>
-            <button class="btn btn--primary btn--block" type="submit">Купить / подключить</button>
-            <p class="form__hint">Заявка уйдёт на hello@b2bcode.ru</p>
+            <button class="btn btn--primary btn--block" type="submit">Запросить счёт</button>
+            <p class="form__hint">Заявка уйдёт на hello@b2bcode.ru · ответим по тарифу и сроку запуска</p>
             <p class="form__status" data-form-status aria-live="polite"></p>
           </form>
         </div>
       </section>
     </main>
 
+    <aside class="buy-bar" aria-label="Открыть Demo">
+      <p class="buy-bar__text">
+        <strong>Сначала Demo</strong> – контур на стенде. Счёт – когда решите, что подходит.
+      </p>
+      <div class="buy-bar__actions">
+        <a class="btn btn--ghost" href="#connect">Получить счёт</a>
+        <a
+          class="btn btn--primary"
+          href="https://system.b2bcode.ru"
+          target="_blank"
+          rel="noopener"
+          >Открыть Demo</a
+        >
+      </div>
+    </aside>
+
     <footer class="site-footer">
       <div class="shell">
         <div class="site-footer__panel">
           <div class="site-footer__grid">
             <div>
-              <div class="site-footer__brand">Б2Б&#8209;<span>код</span></div>
+              <div class="site-footer__brand">Б2Б-<span>код</span></div>
               <p>B2B-System – продукт ООО «Б2Б код». Бизнес без слепых зон.</p>
             </div>
             <div>
@@ -464,6 +1014,8 @@
               <ul>
                 <li><a href="../">О компании</a></li>
                 <li><a href="#pricing">Тарифы</a></li>
+                <li><a href="#referral">Реферальная программа</a></li>
+                <li><a href="#compare">Сравнение с рынком</a></li>
                 <li><a href="../logos/">Варианты лого</a></li>
               </ul>
             </div>
@@ -481,7 +1033,7 @@
         </div>
       </div>
     </footer>
-
+
     <script>
       document.querySelectorAll("[data-year]").forEach((el) => {
         el.textContent = String(new Date().getFullYear());

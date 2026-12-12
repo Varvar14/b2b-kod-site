@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru" data-theme="glass">
+<html lang="ru" data-theme="viz">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,12 +14,17 @@
     <link
       href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Golos+Text:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&family=Manrope:wght@500;600;700;800&family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap"
       rel="stylesheet"
-    />
+    />
     <script type="module" crossorigin src="/b2b-kod-site/assets/modulepreload-polyfill-P2Xu9kJm.js"></script>
-    <script type="module" crossorigin src="/b2b-kod-site/assets/main-B_NX8h5n.js"></script>
+    <script type="module" crossorigin src="/b2b-kod-site/assets/main-z1r-GINF.js"></script>
     <link rel="stylesheet" crossorigin href="/b2b-kod-site/assets/main-C3N83vhC.css">
+    <link rel="stylesheet" crossorigin href="/b2b-kod-site/assets/system-CIvwCp_a.css">
   </head>
   <body>
+    <div class="viz-preloader" data-viz-preloader aria-hidden="true">
+      <div class="viz-preloader__mark">Б2Б-<span>код</span></div>
+    </div>
+
     <div class="page-bg" aria-hidden="true">
       <div class="page-bg__orb page-bg__orb--1"></div>
       <div class="page-bg__orb page-bg__orb--2"></div>
@@ -55,18 +60,18 @@
     </header>
 
     <main>
-      <section class="hero hero--sell">
-        <div class="shell">
-          <div class="hero__glass reveal">
-            <p class="hero__eyebrow">Продукт Б2Б-код · Demo first</p>
-            <h1 class="hero__brand">B2B-<span>System</span></h1>
-            <p class="hero__lead">Бизнес без слепых зон</p>
-            <p class="hero__sub">
+      <section class="hero hero--sell hero--viz">
+        <div class="shell hero--viz__grid">
+          <div class="hero__glass">
+            <p class="hero__eyebrow viz-anim" style="--d: 0.05s">Продукт Б2Б-код · Demo first</p>
+            <h1 class="hero__brand viz-anim" style="--d: 0.18s">B2B-<span>System</span></h1>
+            <p class="hero__lead viz-anim" style="--d: 0.32s">Бизнес без слепых зон</p>
+            <p class="hero__sub viz-anim" style="--d: 0.45s">
               После «сделка выиграна» вы теряете картину. Demo показывает контур
               до денег: объект, задачи, документы и чтение 1С. Не замена CRM и не
               бухгалтерия — операционная оболочка поверх того, что уже есть.
             </p>
-            <div class="hero__actions">
+            <div class="hero__actions viz-anim" style="--d: 0.58s">
               <a
                 class="btn btn--primary"
                 href="https://system.b2bcode.ru"
@@ -77,7 +82,40 @@
               <a class="btn btn--ghost" href="#connect">Получить счёт</a>
               <a class="btn btn--ghost" href="#workspace">Как выглядит внутри</a>
             </div>
-            <p class="hero__micro">1С не переписываем · можно сначала посмотреть Demo</p>
+            <p class="hero__micro viz-anim" style="--d: 0.7s">
+              1С не переписываем · можно сначала посмотреть Demo
+            </p>
+          </div>
+
+          <div class="viz-keys" data-viz-keys aria-hidden="true">
+            <img
+              class="viz-keys__side viz-keys__side--a"
+              src="/b2b-kod-site/product/viz-key-black-a.webp"
+              alt=""
+              width="220"
+              height="220"
+            />
+            <a
+              class="viz-keys__main"
+              href="https://system.b2bcode.ru"
+              target="_blank"
+              rel="noopener"
+              aria-label="Открыть Demo"
+            >
+              <img
+                src="/b2b-kod-site/product/viz-key-enter.webp"
+                alt=""
+                width="420"
+                height="420"
+              />
+            </a>
+            <img
+              class="viz-keys__side viz-keys__side--b"
+              src="/b2b-kod-site/product/viz-key-black-b.webp"
+              alt=""
+              width="200"
+              height="200"
+            />
           </div>
         </div>
       </section>

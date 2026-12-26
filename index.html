@@ -14,10 +14,9 @@
     <link
       href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Golos+Text:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&family=Manrope:wght@500;600;700;800&family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap"
       rel="stylesheet"
-    />
-    <script type="module" crossorigin src="/b2b-kod-site/assets/modulepreload-polyfill-P2Xu9kJm.js"></script>
-    <script type="module" crossorigin src="/b2b-kod-site/assets/main-bWsfyN_P.js"></script>
-    <link rel="stylesheet" crossorigin href="/b2b-kod-site/assets/main-DehFp09l.css">
+    />
+    <script type="module" crossorigin src="/b2b-kod-site/assets/main-H-zIrxy6.js"></script>
+    <link rel="stylesheet" crossorigin href="/b2b-kod-site/assets/main-RZWh0jt-.css">
   </head>
   <body>
     <div class="page-bg" aria-hidden="true">
@@ -101,7 +100,7 @@
             </article>
             <article class="not-us__item glass">
               <strong>Не торговый склад</strong>
-              <p>Нет заказов покупателя «как в МойСклад». Есть объекты и активы.</p>
+              <p>Нет заказов покупателя «как в МойСклад». Есть объекты, материалы и активы.</p>
             </article>
           </div>
         </div>
@@ -144,7 +143,7 @@
                 Нет единого экрана: просрочки, техника, документы, кассовый разрыв
                 по объектам.
               </p>
-              <p class="problem-card__result">Решение: статусы компании для ЛПР, а не сводка к пятнице.</p>
+              <p class="problem-card__result">Решение: состояние компании на одном экране, а не сводка к пятнице.</p>
             </article>
             <article class="problem-card glass">
               <span class="problem-card__tag">Ваша боль</span>
@@ -166,25 +165,33 @@
             <h2 class="section__title">B2B-System – контур, который сначала смотрят в Demo</h2>
             <p class="section__text">
               Длинные объекты, активы, счета, закрывающие. Связываем продажу с
-              исполнением. Схема UI ниже; факт – на стенде.
+              исполнением. Ниже – настоящий экран системы, данные в нём – пример.
             </p>
           </div>
 
-          <div class="product-stage reveal" aria-label="Пример рабочей среды">
+          <div class="product-stage reveal" aria-label="Дашборд собственника">
             <div class="product-stage__chrome" aria-hidden="true">
               <span class="product-stage__dot"></span>
               <span class="product-stage__dot"></span>
               <span class="product-stage__dot"></span>
-              <div class="product-stage__url">system.b2bcode.ru · схема UI · факт в Demo</div>
+              <div class="product-stage__url">system.b2bcode.ru</div>
             </div>
-            <img
-              class="product-stage__frame"
-              src="/b2b-kod-site/product/ui-owner-dashboard.jpg"
-              alt="Сводка собственника в B2B-System: объекты, задачи, парк, долг"
-              width="1600"
-              height="900"
-              loading="lazy"
-            />
+            <a
+              class="product-stage__zoom"
+              href="./product/screen-dashboard.webp"
+              target="_blank"
+              rel="noopener"
+              aria-label="Открыть экран в полном размере: Дашборд собственника"
+            >
+              <img
+                class="product-stage__frame"
+                src="/b2b-kod-site/product/screen-dashboard.webp"
+                alt="Дашборд B2B-System: выставлено, оплачено, долги, просроченные задачи и движение денег"
+                width="1920"
+                height="1200"
+                loading="lazy"
+              />
+            </a>
           </div>
 
           <div class="hero__actions" style="margin-top: 1.25rem">
@@ -202,49 +209,11 @@
             <div class="product-link__eyebrow">Demo · тарифы · счёт</div>
             <h3 class="product-link__title">От выигранной сделки – к прозрачному объекту</h3>
             <p class="product-link__text">
-              Тарифы от 9 900 ₽/мес, экраны рабочей среды, реферал после оплаты.
-              Сначала Demo – счёт, когда контур подошёл.
+              Бесплатный пилот на 30–60 дней, дальше от 2 900 ₽ в месяц. Экраны,
+              тарифы, установка на свой сервер и условия для партнёров.
             </p>
             <span class="product-link__cta">Страница продукта →</span>
           </a>
-        </div>
-      </section>
-
-      <section class="section" id="logos">
-        <div class="shell">
-          <div class="section__head">
-            <span class="section__label">Бренд</span>
-            <h2 class="section__title">Варианты логотипа по смыслам</h2>
-            <p class="section__text">
-              Не привязаны к оформлению сайта. Каждый знак – про идею компании:
-              непрерывность сделки, обзор для собственника, мост к 1С, система работы.
-            </p>
-          </div>
-          <div class="logo-showcase">
-            <a class="logo-showcase__item glass" href="./logos/flow/">
-              <img src="/b2b-kod-site/logos/01-flow.jpg" alt="Логотип Поток" />
-              <strong>Поток · 30 вариантов</strong>
-              <span>Сделка → проект → документы → деньги</span>
-            </a>
-            <a class="logo-showcase__item glass" href="./logos/">
-              <img src="/b2b-kod-site/logos/02-visibility.jpg" alt="Логотип Обзор" />
-              <strong>Обзор</strong>
-              <span>Собственник видит бизнес целиком</span>
-            </a>
-            <a class="logo-showcase__item glass" href="./logos/">
-              <img src="/b2b-kod-site/logos/03-bridge.jpg" alt="Логотип Мост" />
-              <strong>Мост</strong>
-              <span>Между продажей и 1С, без замены учёта</span>
-            </a>
-            <a class="logo-showcase__item glass" href="./logos/">
-              <img src="/b2b-kod-site/logos/04-system.jpg" alt="Логотип Система" />
-              <strong>Система</strong>
-              <span>Код, на котором держится работа</span>
-            </a>
-          </div>
-          <div class="hero__actions" style="margin-top: 1.25rem">
-            <a class="btn btn--ghost" href="./logos/">Открыть все варианты</a>
-          </div>
         </div>
       </section>
 
@@ -267,12 +236,12 @@
             <article class="metric glass">
               <div class="metric__value">1С master</div>
               <div class="metric__label">Бухгалтерию не ломаем</div>
-              <p>Деньги читаем из 1С. Пишем только по согласованному контуру.</p>
+              <p>Деньги читаем из 1С. Учёт остаётся у бухгалтера.</p>
             </article>
             <article class="metric glass">
-              <div class="metric__value">от 9&nbsp;900&nbsp;₽</div>
-              <div class="metric__label">Месяц · тарифы на /system/</div>
-              <p>Счёт после Demo. Внедрение – отдельно.</p>
+              <div class="metric__value">0&nbsp;₽</div>
+              <div class="metric__label">Пилот на 30–60 дней</div>
+              <p>Дальше <a href="./system/#pricing">тарифы</a> от 2 900 ₽ в месяц. Платное внедрение – по желанию.</p>
             </article>
             <article class="metric glass">
               <div class="metric__value">реферал</div>
@@ -293,8 +262,7 @@
             <h2 class="section__title">Подключение, цифры, повтор на следующих объектах</h2>
             <p class="section__text">
               Подключаете контур исполнения, настраиваем дерево процессов под вашу
-              компанию и считаем эффект на ваших данных. Отраслевые разделы — позже,
-              если сегмент подтвердится спросом.
+              компанию и считаем эффект на ваших данных.
             </p>
           </div>
           <ol class="steps">
@@ -311,17 +279,17 @@
               <div>
                 <strong>Фиксация результата</strong>
                 <p>
-                  Считаем нагрузку, просрочки, прозрачность денег и объектов –
-                  основа кейса и управленческой картины.
+                  Считаем нагрузку, просрочки и долги по объектам: видно, что
+                  изменилось после подключения.
                 </p>
               </div>
             </li>
             <li class="glass">
               <div>
-                <strong>Отраслевой шаблон</strong>
+                <strong>Свой шаблон</strong>
                 <p>
-                  Повторяемый процесс: следующие объекты и компании отрасли
-                  стартуют быстрее.
+                  Удачный процесс сохраняется шаблоном: следующий объект
+                  стартует быстрее.
                 </p>
               </div>
             </li>
@@ -333,10 +301,10 @@
         <div class="shell split">
           <div class="glass panel">
             <span class="section__label">Счёт после Demo</span>
-            <h2 class="section__title">Сначала Demo – потом счёт и внедрение</h2>
+            <h2 class="section__title">Сначала Demo и бесплатный пилот – потом счёт</h2>
             <p class="section__text">
-              Стенд уже работает. Если контур подходит – заявка на счёт: тариф, срок
-              запуска и внедрение под ваш контур.
+              Стенд уже работает. Если контур подходит – начните пилот за 0 ₽ или
+              запросите счёт. Внедрение – по желанию.
             </p>
             <div class="hero__actions" style="margin-top: 1.25rem">
               <a class="btn btn--primary" href="https://system.b2bcode.ru" target="_blank" rel="noopener"
@@ -394,8 +362,8 @@
               <ul>
                 <li><a href="./system/">B2B-System</a></li>
                 <li><a href="./system/#pricing">Тарифы</a></li>
-                <li><a href="./logos/">Варианты лого</a></li>
-                <li><a href="./design-variants/">Варианты дизайна</a></li>
+                <li><a href="./system/#box">Коробочная версия</a></li>
+                <li><a href="./system/#partners">Партнёрам 1С:Франчайзи</a></li>
                 <li><a href="https://system.b2bcode.ru">Открыть Demo</a></li>
               </ul>
             </div>
@@ -413,7 +381,7 @@
         </div>
       </div>
     </footer>
-
+
     <script>
       document.querySelectorAll("[data-year]").forEach((el) => {
         el.textContent = String(new Date().getFullYear());
